@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program Try Out SKD Gratis CPNS 2026 | rekrutmencpns.id</title>
+  <link rel="icon" href="https://app.rekrutmencpns.id/assets/images/logo.png" type="image/png" />
+  <meta name="description" content="Try Out SKD CPNS 2026: simulasi CAT 110 soal TWK, TIU, TKP dengan timer 100 menit, penilaian sesuai passing grade, ranking nasional, dan strategi pengerjaan." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#EAF5FF" />
+  <link rel="canonical" href="https://rekrutmencpns.id/tryout" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Try Out SKD CPNS 2026 - rekrutmencpns.id" />
+  <meta property="og:description" content="Simulasi SKD CAT 110 soal, skor langsung keluar, dan ranking nasional." />
+  <meta property="og:url" content="https://rekrutmencpns.id/tryout" />
+  <meta property="og:image" content="https://rekrutmencpns.id/assets/img/og-image.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" />
+
+  <style>
+    /* Halaman Try Out SKD CPNS. Gaya sama dengan halaman utama (biru muda, Poppins).
+       Isi: kartu peserta, aturan & penilaian, cek passing grade, strategi 100 menit, paket, alur, FAQ. */
+    :root {
+      --sky-50: #F4FAFF; --sky-100: #EAF5FF; --sky-200: #D6EBFF; --sky-300: #B5DBFF;
+      --sky-500: #3A9BF0; --sky-600: #1F84E0; --sky-700: #166BBA;
+      --white: #FFFFFF; --text: #12304D; --muted: #56708A; --soft: #8FA5BB; --line: #DCEAF6;
+      --sun: #FFB547; --sun-soft: #FFF4E0;
+      --mint: #18A57A; --mint-soft: #E2F6EF;
+      --red: #D64550; --red-soft: #FDECEE;
+      --twk: #E04C6B; --twk-soft: #FDECF0;
+      --tiu: #1F84E0; --tiu-soft: #EAF5FF;
+      --tkp: #18A57A; --tkp-soft: #E2F6EF;
+      --font: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      --shadow: 0 2px 6px rgba(18,48,77,.04), 0 20px 44px -26px rgba(22,107,186,.35);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    body { margin: 0; font-family: var(--font); background: var(--sky-50); color: var(--text); font-size: 15.5px; line-height: 1.7; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    a { color: inherit; text-decoration: none; }
+    button, input { font-family: inherit; }
+    h1, h2, h3, h4 { margin: 0; line-height: 1.2; letter-spacing: -0.02em; text-wrap: balance; }
+    p { margin: 0; }
+    :focus-visible { outline: 3px solid var(--sky-500); outline-offset: 2px; border-radius: 8px; }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 0 20px; }
+    section { padding: 96px 0; }
+    .j { text-align: justify; hyphens: auto; }
+
+    .pill { display: inline-flex; align-items: center; gap: 8px; font-size: .8rem; font-weight: 600; color: var(--sky-700); background: var(--sky-100); border: 1px solid var(--sky-200); padding: 6px 14px; border-radius: 999px; }
+    .h2 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); font-weight: 700; margin-top: 14px; }
+    .h2 span { color: var(--sky-600); }
+    .lead { color: var(--muted); font-size: 1rem; margin-top: 12px; max-width: 600px; }
+    .head { margin-bottom: 44px; }
+    .head.c { text-align: center; } .head.c .lead { margin-left: auto; margin-right: auto; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 600 .96rem/1 var(--font); padding: 15px 26px; border-radius: 14px; border: 1.5px solid transparent; cursor: pointer; transition: transform .2s, background .2s, border-color .2s, color .2s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-sky { background: var(--sky-600); color: #fff; box-shadow: 0 14px 28px -14px rgba(31,132,224,.8); }
+    .btn-sky:hover { background: var(--sky-700); }
+    .btn-white { background: var(--white); color: var(--text); border-color: var(--line); }
+    .btn-white:hover { border-color: var(--sky-500); color: var(--sky-700); }
+    .btn-sm { padding: 11px 18px; font-size: .88rem; border-radius: 12px; }
+    .btn-full { width: 100%; }
+
+    /* ===== NAV (sama dengan halaman utama) ===== */
+    .nav { position: sticky; top: 0; z-index: 60; background: rgba(244,250,255,.88); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid transparent; transition: border-color .3s, background .3s; }
+    .nav.scrolled { border-color: var(--line); background: rgba(255,255,255,.92); }
+    .nav .wrap { height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 20px; position: relative; }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.12rem; letter-spacing: -.02em; }
+    .logo i { width: 38px; height: 38px; border-radius: 12px; background: linear-gradient(135deg, #5BB4FF, #1F84E0); color: #fff; display: grid; place-items: center; font-size: 1.05rem; font-style: normal; }
+    .logo b { color: var(--sky-600); font-weight: 700; }
+    .menu { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex: 1; margin-left: 36px; }
+    .links { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; }
+    .links a { font-size: .9rem; font-weight: 500; color: var(--muted); padding: 8px 12px; border-radius: 10px; transition: .2s; }
+    .links a:hover { color: var(--sky-700); background: var(--sky-100); }
+    .links a.on { color: var(--sky-700); background: var(--sky-100); font-weight: 600; }
+    .new { font-size: .62rem; font-weight: 700; background: var(--sun); color: #5A3A00; padding: 2px 7px; border-radius: 999px; margin-left: 4px; vertical-align: 2px; }
+    .auth { display: flex; gap: 8px; }
+    .burger { display: none; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line); background: var(--white); color: var(--text); font-size: 1.3rem; cursor: pointer; }
+    @media (max-width: 1000px) {
+      .burger { display: grid; place-items: center; }
+      .menu { display: none; position: absolute; top: 76px; left: 12px; right: 12px; margin: 0; flex-direction: column; align-items: stretch; gap: 8px; background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 12px; box-shadow: var(--shadow); }
+      .menu.open { display: flex; }
+      .links { flex-direction: column; }
+      .links a { display: block; padding: 12px 14px; }
+      .auth { border-top: 1px solid var(--line); padding-top: 12px; }
+      .auth .btn { flex: 1; }
+    }
+
+    /* ===== HERO ===== */
+    .hero { position: relative; padding: 56px 0 120px; background: linear-gradient(180deg, var(--sky-100) 0%, var(--sky-50) 100%); overflow: hidden; }
+    .hero::before { content: ""; position: absolute; width: 560px; height: 560px; right: -160px; top: -200px; border-radius: 50%; background: radial-gradient(circle, rgba(91,180,255,.35), transparent 70%); pointer-events: none; }
+    .hero .wave { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 80px; display: block; }
+    .hero-grid { position: relative; display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+    .crumb { font-size: .85rem; color: var(--soft); margin-bottom: 16px; }
+    .crumb a:hover { color: var(--sky-700); }
+    .crumb i { font-size: .7rem; margin: 0 6px; }
+    .ann { display: inline-flex; align-items: center; gap: 10px; background: var(--white); border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px 6px 6px; font-size: .86rem; font-weight: 500; color: var(--muted); box-shadow: var(--shadow); }
+    .ann span { background: var(--sky-600); color: #fff; font-weight: 700; font-size: .74rem; padding: 5px 11px; border-radius: 999px; white-space: nowrap; }
+    .hero h1 { font-size: clamp(2.3rem, 5vw, 3.7rem); font-weight: 800; letter-spacing: -.035em; margin: 22px 0 16px; }
+    .hero h1 span { color: var(--sky-600); }
+    .hero .lead { font-size: 1.07rem; max-width: 560px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .facts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .facts span { display: inline-flex; align-items: center; gap: 8px; background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 8px 12px; font-size: .86rem; font-weight: 500; color: var(--muted); }
+    .facts i { color: var(--sky-600); }
+
+    /* Kartu peserta try out */
+    .ticket { background: var(--white); border: 1px solid var(--line); border-radius: 26px; box-shadow: 0 40px 80px -40px rgba(22,107,186,.55); overflow: hidden; max-width: 440px; margin-left: auto; width: 100%; }
+    .tk-top { background: linear-gradient(135deg, #5BB4FF, #1F84E0); color: #fff; padding: 20px 22px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .tk-top small { display: block; font-size: .7rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; opacity: .85; }
+    .tk-top b { font-size: 1.1rem; font-weight: 700; }
+    .tk-top .tag { background: rgba(255,255,255,.22); font-size: .74rem; font-weight: 700; padding: 6px 12px; border-radius: 999px; white-space: nowrap; }
+    .tk-cut { position: relative; border-top: 2px dashed var(--line); margin: 0 22px; }
+    .tk-cut::before, .tk-cut::after { content: ""; position: absolute; top: -12px; width: 22px; height: 22px; border-radius: 50%; background: var(--sky-100); border: 1px solid var(--line); }
+    .tk-cut::before { left: -34px; } .tk-cut::after { right: -34px; }
+    .tk-body { padding: 18px 22px; }
+    .tk-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 16px; }
+    .tk-grid div small { display: block; font-size: .72rem; color: var(--soft); font-weight: 500; }
+    .tk-grid div b { font-size: .95rem; font-weight: 600; }
+    .tk-subs { display: grid; gap: 8px; }
+    .tk-sub { display: grid; grid-template-columns: 48px 1fr auto; gap: 12px; align-items: center; font-size: .86rem; }
+    .tk-sub .code { font-size: .74rem; font-weight: 700; padding: 4px 0; border-radius: 8px; text-align: center; }
+    .tk-sub .bar { height: 8px; border-radius: 999px; background: var(--sky-100); overflow: hidden; }
+    .tk-sub .bar i { display: block; height: 100%; border-radius: 999px; }
+    .tk-sub span:last-child { color: var(--muted); font-variant-numeric: tabular-nums; }
+    .c-twk { background: var(--twk-soft); color: var(--twk); }
+    .c-tiu { background: var(--tiu-soft); color: var(--tiu); }
+    .c-tkp { background: var(--tkp-soft); color: var(--tkp); }
+    .tk-foot { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 22px; background: var(--sky-50); border-top: 1px solid var(--line); font-size: .84rem; color: var(--muted); flex-wrap: wrap; }
+    .tk-foot b { color: var(--sky-700); font-variant-numeric: tabular-nums; }
+
+    /* ===== ATURAN & PENILAIAN ===== */
+    .rules { display: grid; grid-template-columns: 1.3fr 1fr; gap: 24px; align-items: start; }
+    .rules > *, .strat > *, .calc > *, .hero-grid > * { min-width: 0; }
+    .table-wrap { background: var(--white); border: 1px solid var(--line); border-radius: 24px; overflow-x: auto; }
+    table.sc { width: 100%; border-collapse: collapse; font-size: .93rem; min-width: 540px; }
+    table.sc th { text-align: left; font-size: .72rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); background: var(--sky-50); padding: 14px 18px; }
+    table.sc td { padding: 16px 18px; border-top: 1px solid var(--line); vertical-align: top; font-variant-numeric: tabular-nums; }
+    table.sc td:first-child { font-weight: 600; }
+    table.sc .code { display: inline-block; font-size: .74rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin-right: 8px; }
+    table.sc .pg { display: inline-block; background: var(--sky-600); color: #fff; font-weight: 700; padding: 3px 12px; border-radius: 999px; font-size: .86rem; }
+    table.sc tfoot td { background: var(--sky-50); font-weight: 600; }
+    .rule-list { display: grid; gap: 12px; }
+    .rule { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 18px 20px; display: flex; gap: 14px; align-items: flex-start; }
+    .rule i { width: 42px; height: 42px; border-radius: 13px; display: grid; place-items: center; font-size: 1.1rem; flex-shrink: 0; background: var(--sky-100); color: var(--sky-600); }
+    .rule h3 { font-size: .98rem; font-weight: 600; margin-bottom: 2px; }
+    .rule p { color: var(--muted); font-size: .9rem; }
+    .src { margin-top: 14px; font-size: .82rem; color: var(--soft); }
+
+    /* ===== CEK PASSING GRADE ===== */
+    .pg-sec { background: var(--white); border-block: 1px solid var(--line); }
+    .calc { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); border-radius: 26px; overflow: hidden; background: var(--sky-50); }
+    .calc-form { padding: 32px; display: grid; gap: 20px; align-content: start; background: var(--white); }
+    .field label { display: flex; justify-content: space-between; gap: 10px; font-weight: 600; font-size: .94rem; margin-bottom: 8px; }
+    .field label span { font-size: .78rem; font-weight: 500; color: var(--soft); }
+    .field-row { display: flex; align-items: center; gap: 14px; }
+    .field input[type=range] { flex: 1; accent-color: var(--sky-600); min-width: 0; }
+    .field input[type=number] { width: 84px; padding: 10px; border-radius: 12px; border: 1.5px solid var(--line); font-weight: 700; font-size: 1rem; color: var(--text); text-align: center; background: var(--sky-50); }
+    .field input[type=number]:focus { outline: none; border-color: var(--sky-500); }
+    .calc-note { font-size: .8rem; color: var(--soft); }
+    .calc-res { padding: 32px; display: grid; gap: 16px; align-content: start; }
+    .res-total { display: flex; align-items: baseline; gap: 8px; }
+    .res-total b { font-size: 3.6rem; font-weight: 800; letter-spacing: -.04em; line-height: 1; }
+    .res-total span { color: var(--soft); }
+    .verdict { display: inline-flex; align-items: center; gap: 8px; width: fit-content; font-weight: 700; padding: 9px 16px; border-radius: 999px; font-size: .92rem; }
+    .verdict.ok { background: var(--mint-soft); color: var(--mint); }
+    .verdict.no { background: var(--red-soft); color: var(--red); }
+    .res-row { display: grid; grid-template-columns: 46px 1fr 96px; align-items: center; gap: 12px; background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 11px 14px; font-size: .88rem; }
+    .res-row b { font-weight: 700; }
+    .res-bar { position: relative; height: 8px; border-radius: 999px; background: var(--sky-100); }
+    .res-bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 999px; transition: width .3s; }
+    .res-bar em { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--sun); border-radius: 2px; }
+    .st { font-size: .78rem; font-weight: 700; text-align: right; }
+    .st.ok { color: var(--mint); } .st.no { color: var(--red); }
+    .advice { color: var(--muted); font-size: .92rem; }
+
+    /* ===== STRATEGI ===== */
+    .strat { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+    .time-card { background: var(--white); border: 1px solid var(--line); border-radius: 24px; padding: 28px; }
+    .time-card h3 { font-size: 1.1rem; font-weight: 600; margin-bottom: 4px; }
+    .time-card > p { color: var(--muted); font-size: .9rem; margin-bottom: 20px; }
+    .timebar { display: flex; height: 44px; border-radius: 14px; overflow: hidden; font-size: .78rem; font-weight: 700; color: #fff; }
+    .timebar div { display: grid; place-items: center; min-width: 0; }
+    .time-legend { display: grid; gap: 10px; margin-top: 20px; }
+    .tl-row { display: grid; grid-template-columns: 14px 1fr auto; gap: 12px; align-items: center; font-size: .9rem; }
+    .tl-row i { width: 14px; height: 14px; border-radius: 4px; }
+    .tl-row span:last-child { color: var(--muted); font-variant-numeric: tabular-nums; }
+    .pace { margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--line); font-size: .86rem; color: var(--muted); }
+    .pace b { color: var(--text); }
+    .tips { display: grid; gap: 12px; counter-reset: tip; }
+    .tip { background: var(--white); border: 1px solid var(--line); border-radius: 20px; padding: 18px 20px 18px 66px; position: relative; counter-increment: tip; }
+    .tip::before { content: counter(tip); position: absolute; left: 20px; top: 18px; width: 32px; height: 32px; border-radius: 10px; background: var(--sky-600); color: #fff; font-weight: 700; font-size: .9rem; display: grid; place-items: center; }
+    .tip h3 { font-size: .98rem; font-weight: 600; margin-bottom: 2px; }
+    .tip p { color: var(--muted); font-size: .9rem; }
+
+    /* ===== HASIL ===== */
+    .result-sec { background: var(--sky-100); }
+    .result-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .r-card { background: var(--white); border: 1px solid var(--line); border-radius: 22px; padding: 26px; }
+    .r-card i { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; font-size: 1.25rem; background: var(--sky-100); color: var(--sky-600); margin-bottom: 16px; }
+    .r-card h3 { font-size: 1.04rem; font-weight: 600; margin-bottom: 6px; }
+    .r-card p { color: var(--muted); font-size: .92rem; }
+
+    /* ===== PAKET ===== */
+    .cmp { max-width: 880px; margin: 0 auto; background: var(--white); border: 1px solid var(--line); border-radius: 26px; overflow: hidden; box-shadow: var(--shadow); }
+    .cmp-head, .cmp-row, .cmp-btn { display: grid; grid-template-columns: 1.3fr 1fr 1fr; }
+    .cmp-head > div { padding: 26px 22px; min-width: 0; }
+    .cmp-head .ph { border-left: 1px solid var(--line); text-align: center; display: grid; gap: 4px; justify-items: center; align-content: start; }
+    .cmp-head .ph.pro { background: var(--sky-100); position: relative; }
+    .cmp-head .name { font-size: .78rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+    .cmp-head .pro .name { color: var(--sky-700); }
+    .cmp-head .amt { font-size: 1.8rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.15; }
+    .cmp-head .amt small { font-size: .8rem; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+    .cmp-head .note { font-size: .78rem; color: var(--muted); }
+    .cmp-head .best { position: absolute; top: 10px; right: 10px; background: var(--sun); color: #5A3A00; font-size: .64rem; font-weight: 700; padding: 3px 8px; border-radius: 999px; }
+    .cmp-head h3 { font-size: 1.1rem; font-weight: 700; }
+    .cmp-head p { color: var(--muted); font-size: .86rem; margin-top: 4px; }
+    .cmp-row { border-top: 1px solid var(--line); font-size: .92rem; }
+    .cmp-row > div { padding: 14px 22px; display: flex; align-items: center; min-width: 0; }
+    .cmp-row > div + div { border-left: 1px solid var(--line); justify-content: center; text-align: center; }
+    .cmp-row > div:last-child, .cmp-btn > div:last-child { background: #F7FBFF; }
+    .yes { color: var(--mint); font-size: 1.1rem; } .no { color: #C3D2E0; font-size: 1.1rem; }
+    .lim { font-size: .84rem; color: var(--muted); }
+    .cmp-btn { border-top: 1px solid var(--line); }
+    .cmp-btn > div { padding: 18px 22px; min-width: 0; }
+    .cmp-btn > div + div { border-left: 1px solid var(--line); }
+
+    /* ===== ALUR ===== */
+    .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .step { background: var(--white); border: 1px solid var(--line); border-radius: 22px; padding: 26px 22px; position: relative; }
+    .step .no-s { font-size: 2.4rem; font-weight: 800; color: var(--sky-200); line-height: 1; position: absolute; right: 18px; top: 14px; }
+    .step i { width: 48px; height: 48px; border-radius: 14px; background: var(--sky-600); color: #fff; display: grid; place-items: center; font-size: 1.2rem; margin-bottom: 16px; }
+    .step h3 { font-size: 1.02rem; font-weight: 600; margin-bottom: 6px; }
+    .step p { color: var(--muted); font-size: .9rem; }
+
+    /* ===== FAQ ===== */
+    .faq { max-width: 820px; margin: 0 auto; display: grid; gap: 12px; }
+    details { background: var(--white); border: 1px solid var(--line); border-radius: 18px; padding: 0 22px; transition: border-color .2s, box-shadow .2s; }
+    details[open] { border-color: var(--sky-300); box-shadow: var(--shadow); }
+    summary { list-style: none; cursor: pointer; padding: 19px 0; font-weight: 600; font-size: .96rem; display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+    summary::-webkit-details-marker { display: none; }
+    summary::after { content: "+"; width: 30px; height: 30px; border-radius: 50%; background: var(--sky-100); color: var(--sky-700); display: grid; place-items: center; font-weight: 600; font-size: 1.15rem; flex-shrink: 0; transition: transform .2s; }
+    details[open] summary::after { transform: rotate(45deg); background: var(--sky-600); color: #fff; }
+    details p { color: var(--muted); font-size: .93rem; padding-bottom: 19px; text-align: justify; hyphens: auto; }
+
+    /* ===== CTA ===== */
+    .cta { border-radius: 32px; padding: 60px 48px; background: linear-gradient(120deg, #DDEFFF 0%, #EAF5FF 50%, #F3F9FF 100%); border: 1px solid var(--sky-200); display: grid; grid-template-columns: 1.4fr 1fr; gap: 32px; align-items: center; position: relative; overflow: hidden; }
+    .cta::after { content: ""; position: absolute; width: 300px; height: 300px; right: -90px; bottom: -150px; border-radius: 50%; border: 40px solid rgba(58,155,240,.12); }
+    .cta > * { position: relative; z-index: 1; }
+    .cta h2 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); font-weight: 700; }
+    .cta p { color: var(--muted); margin-top: 12px; }
+    .cta .acts { display: grid; gap: 10px; justify-items: end; }
+    .cta .acts small { color: var(--muted); font-size: .88rem; }
+    .cta .acts small a { color: var(--sky-700); font-weight: 600; }
+
+    /* ===== FOOTER (sama dengan halaman utama) ===== */
+    footer { margin-top: 96px; background: var(--sky-100); border-top: 1px solid var(--sky-200); padding: 72px 0 28px; }
+    .foot { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.3fr; gap: 40px; }
+    .foot h4 { font-size: .9rem; font-weight: 600; margin-bottom: 16px; }
+    .foot .about-f { color: var(--muted); font-size: .92rem; margin: 16px 0 20px; max-width: 320px; text-align: justify; hyphens: auto; }
+    .foot a.fl { display: block; color: var(--muted); font-size: .92rem; margin-bottom: 10px; transition: .2s; }
+    .foot a.fl:hover { color: var(--sky-700); }
+    .soc { display: flex; flex-wrap: wrap; gap: 8px; }
+    .soc a { width: 40px; height: 40px; border-radius: 12px; background: var(--white); border: 1px solid var(--line); color: var(--sky-700); display: grid; place-items: center; transition: .2s; }
+    .soc a:hover { background: var(--sky-600); border-color: var(--sky-600); color: #fff; }
+    .ct { display: flex; gap: 10px; align-items: center; color: var(--muted); font-size: .92rem; margin-bottom: 12px; }
+    .ct i { color: var(--sky-600); }
+    .ct a:hover { color: var(--sky-700); }
+    .warn { margin-top: 44px; background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; font-size: .86rem; color: var(--muted); display: flex; gap: 10px; }
+    .warn i { color: var(--sky-600); }
+    .warn a { color: var(--sky-700); font-weight: 600; }
+    .copy { margin-top: 22px; padding-top: 20px; border-top: 1px solid var(--sky-200); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; color: var(--soft); font-size: .85rem; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1000px) {
+      section { padding: 80px 0; }
+      .hero { padding-bottom: 110px; }
+      .hero-grid, .rules, .calc, .strat { grid-template-columns: 1fr; }
+      .hero-copy { text-align: center; }
+      .hero .lead { margin-left: auto; margin-right: auto; }
+      .hero-btns, .facts { justify-content: center; }
+      .ticket { margin: 0 auto; }
+      .result-grid { grid-template-columns: 1fr 1fr; }
+      .steps { grid-template-columns: 1fr 1fr; }
+      .cta { grid-template-columns: 1fr; text-align: center; padding: 48px 28px; }
+      .cta .acts { justify-items: center; }
+      .foot { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 640px) {
+      .wrap { padding: 0 16px; }
+      .hero { padding-top: 36px; }
+      .hero-btns .btn { flex: 1 1 100%; }
+      .calc-form, .calc-res { padding: 22px; }
+      .res-total b { font-size: 3rem; }
+      .res-row { grid-template-columns: 40px 1fr 84px; padding: 10px 12px; }
+      .timebar { font-size: .7rem; }
+      .result-grid, .steps { grid-template-columns: 1fr; }
+      .cmp-head, .cmp-row, .cmp-btn { grid-template-columns: 1.2fr 1fr 1fr; }
+      .cmp-head .info p { display: none; }
+      .cmp-head .info { padding: 18px 12px; }
+      .cmp-head .info h3 { font-size: .95rem; }
+      .cmp-head .ph { padding: 30px 6px 16px; }
+      .cmp-head .amt { font-size: 1.15rem; }
+      .cmp-head .best { right: 50%; transform: translateX(50%); top: 8px; white-space: nowrap; }
+      .cmp-row > div, .cmp-btn > div { padding: 12px 8px; font-size: .82rem; }
+      .cmp-row > div:first-child { padding-left: 12px; }
+      .cmp-btn .btn { padding: 12px 6px; font-size: .78rem; }
+      .foot { grid-template-columns: 1fr; gap: 28px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
+  </style>
+</head>
+
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a href="https://rekrutmencpns.id" class="logo"><i class="bi bi-mortarboard-fill"></i><span>rekrutmen<b>cpns</b>.id</span></a>
+      <button class="burger" id="burger" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i class="bi bi-list"></i></button>
+      <div class="menu" id="menu">
+      <ul class="links">
+       
+          <li><a href="https://rekrutmencpns.id/#jadwal">Jadwal</a></li>
+       
+          <li><a href="https://rekrutmencpns.id/#paket">Paket</a></li>
+          <li><a href="https://rekrutmencpns.id/tryout">Try Out</a></li>
+          <li><a href="https://rekrutmencpns.id/materi">Materi</a></li>
+             <li><a href="https://rekrutmencpns.id/formasi">Formasi</a></li>
+          <li><a href="https://rekrutmencpns.id/cpns" class="on" aria-current="page">CPNS 2026<span class="new">Baru</span></a></li>
+        </ul></span></a></li>
+        </ul>
+        <div class="auth">
+          <a href="https://app.rekrutmencpns.id/login" class="btn btn-white btn-sm">Masuk</a>
+          <a href="https://app.rekrutmencpns.id/register" class="btn btn-sky btn-sm">Daftar Gratis</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="crumb"><a href="https://rekrutmencpns.id">Home</a><i class="bi bi-chevron-right"></i>Try Out SKD</div>
+          <span class="ann" id="heroAnn"><span id="heroDays">-- hari</span> lagi menuju estimasi pengumuman CPNS 2026</span>
+          <h1>Try Out <span>SKD CPNS 2026</span></h1>
+          <p class="lead j">Ukur kesiapanmu dengan simulasi SKD yang mengikuti format seleksi CPNS: 110 soal TWK, TIU, dan TKP dalam 100 menit, penilaian sesuai passing grade, dan peringkat nasional begitu ujian selesai.</p>
+          <div class="hero-btns">
+            <a href="https://app.rekrutmencpns.id/register" class="btn btn-sky">Mulai Try Out Gratis <i class="bi bi-arrow-right"></i></a>
+            <a href="#cek-pg" class="btn btn-white"><i class="bi bi-calculator"></i> Cek Passing Grade</a>
+          </div>
+          <div class="facts">
+            <span><i class="bi bi-ui-checks"></i> 110 soal</span>
+            <span><i class="bi bi-stopwatch"></i> 100 menit</span>
+            <span><i class="bi bi-trophy"></i> Ranking nasional</span>
+            <span><i class="bi bi-gift"></i> 1x gratis</span>
+          </div>
+        </div>
+
+        <div class="ticket" aria-label="Contoh kartu peserta try out">
+          <div class="tk-top">
+            <div><small>Kartu Peserta</small><b>Try Out SKD CPNS</b></div>
+            <span class="tag">Sistem CAT</span>
+          </div>
+          <div class="tk-body">
+            <div class="tk-grid">
+              <div><small>Jumlah soal</small><b>110 butir</b></div>
+              <div><small>Durasi</small><b>100 menit</b></div>
+              <div><small>Nilai maksimal</small><b>550</b></div>
+              <div><small>Hasil</small><b>Langsung keluar</b></div>
+            </div>
+          </div>
+          <div class="tk-cut"></div>
+          <div class="tk-body">
+            <div class="tk-subs">
+              <div class="tk-sub"><span class="code c-twk">TWK</span><div class="bar"><i style="width:27.3%;background:var(--twk)"></i></div><span>30 soal</span></div>
+              <div class="tk-sub"><span class="code c-tiu">TIU</span><div class="bar"><i style="width:31.8%;background:var(--tiu)"></i></div><span>35 soal</span></div>
+              <div class="tk-sub"><span class="code c-tkp">TKP</span><div class="bar"><i style="width:40.9%;background:var(--tkp)"></i></div><span>45 soal</span></div>
+            </div>
+          </div>
+          <div class="tk-foot"><span>Panjang bar = porsi soal dari 110</span><span>Timer <b id="timer">01:40:00</b></span></div>
+        </div>
+      </div>
+      <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 44 C 240 80, 480 10, 720 36 S 1200 72, 1440 26 L 1440 80 L 0 80 Z" fill="#F4FAFF"/></svg>
+    </section>
+
+    <!-- ===== ATURAN & PENILAIAN ===== -->
+    <section id="aturan" style="padding-top:40px;">
+      <div class="wrap">
+        <div class="head">
+          <span class="pill"><i class="bi bi-journal-check"></i> Aturan &amp; Penilaian</span>
+          <h2 class="h2">Cara skor SKD <span>dihitung</span></h2>
+          <p class="lead j">Try out kami memakai aturan penilaian yang sama dengan SKD CPNS, jadi skor yang kamu dapat bisa langsung dibandingkan dengan ambang batas seleksi.</p>
+        </div>
+        <div class="rules">
+          <div>
+            <div class="table-wrap">
+              <table class="sc">
+                <thead><tr><th>Subtes</th><th>Soal</th><th>Skor per soal</th><th>Maks</th><th>Ambang batas</th></tr></thead>
+                <tbody>
+                  <tr><td><span class="code c-twk">TWK</span>Wawasan Kebangsaan</td><td>30</td><td>Benar 5, salah 0</td><td>150</td><td><span class="pg">65</span></td></tr>
+                  <tr><td><span class="code c-tiu">TIU</span>Intelegensia Umum</td><td>35</td><td>Benar 5, salah 0</td><td>175</td><td><span class="pg">80</span></td></tr>
+                  <tr><td><span class="code c-tkp">TKP</span>Karakteristik Pribadi</td><td>45</td><td>1 sampai 5 per pilihan</td><td>225</td><td><span class="pg">166</span></td></tr>
+                </tbody>
+                <tfoot><tr><td>Total</td><td>110</td><td>100 menit</td><td>550</td><td>Lolos ketiganya</td></tr></tfoot>
+              </table>
+            </div>
+            <p class="src">Ambang batas mengacu KepmenPANRB Nomor 321 Tahun 2024 untuk formasi umum. Ketentuan 2026 mengikuti keputusan resmi.</p>
+          </div>
+          <div class="rule-list">
+            <div class="rule"><i class="bi bi-dash-circle"></i><div><h3>Tidak ada nilai minus</h3><p class="j">Jawaban salah atau kosong bernilai 0. Isi semua soal, jangan ada yang dilewatkan.</p></div></div>
+            <div class="rule"><i class="bi bi-diagram-3"></i><div><h3>Wajib lolos ketiga subtes</h3><p class="j">Skor total tinggi tidak cukup. Satu subtes di bawah ambang batas berarti tidak lolos SKD.</p></div></div>
+            <div class="rule"><i class="bi bi-sort-numeric-down"></i><div><h3>Peringkat berdasarkan total</h3><p class="j">Peserta yang lolos ambang batas diurutkan berdasarkan total skor untuk melaju ke tahap SKB.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CEK PASSING GRADE ===== -->
+    <section id="cek-pg" class="pg-sec">
+      <div class="wrap">
+        <div class="head c">
+          <span class="pill"><i class="bi bi-calculator"></i> Cek Passing Grade</span>
+          <h2 class="h2">Sudah lolos ambang batas <span>atau belum?</span></h2>
+          <p class="lead">Masukkan skor try out terakhirmu. Kalkulator langsung mengecek ketiga subtes.</p>
+        </div>
+        <div class="calc">
+          <form class="calc-form" onsubmit="return false">
+            <div class="field">
+              <label for="twkN">TWK <span>maks 150 &#xB7; ambang 65</span></label>
+              <div class="field-row"><input type="range" id="twkR" min="0" max="150" step="5" value="85" aria-label="Geser skor TWK" /><input type="number" id="twkN" min="0" max="150" step="5" value="85" /></div>
+            </div>
+            <div class="field">
+              <label for="tiuN">TIU <span>maks 175 &#xB7; ambang 80</span></label>
+              <div class="field-row"><input type="range" id="tiuR" min="0" max="175" step="5" value="75" aria-label="Geser skor TIU" /><input type="number" id="tiuN" min="0" max="175" step="5" value="75" /></div>
+            </div>
+            <div class="field">
+              <label for="tkpN">TKP <span>maks 225 &#xB7; ambang 166</span></label>
+              <div class="field-row"><input type="range" id="tkpR" min="45" max="225" step="1" value="172" aria-label="Geser skor TKP" /><input type="number" id="tkpN" min="45" max="225" step="1" value="172" /></div>
+            </div>
+            <p class="calc-note">Skor TWK dan TIU kelipatan 5. Skor TKP minimal 45 karena setiap soal bernilai paling rendah 1.</p>
+          </form>
+          <div class="calc-res" aria-live="polite">
+            <div class="res-total"><b id="resTotal">332</b><span>/ 550</span></div>
+            <span class="verdict no" id="verdict"><i class="bi bi-x-circle-fill"></i> Belum lolos</span>
+            <div class="res-row"><b>TWK</b><div class="res-bar"><i id="barTwk"></i><em style="left:43.3%"></em></div><span class="st" id="stTwk"></span></div>
+            <div class="res-row"><b>TIU</b><div class="res-bar"><i id="barTiu"></i><em style="left:45.7%"></em></div><span class="st" id="stTiu"></span></div>
+            <div class="res-row"><b>TKP</b><div class="res-bar"><i id="barTkp"></i><em style="left:73.8%"></em></div><span class="st" id="stTkp"></span></div>
+            <p class="advice j" id="advice"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STRATEGI ===== -->
+    <section id="strategi">
+      <div class="wrap">
+        <div class="head">
+          <span class="pill"><i class="bi bi-lightbulb"></i> Strategi</span>
+          <h2 class="h2">Atur 100 menit <span>dengan cerdas</span></h2>
+          <p class="lead j">Rata-rata kamu hanya punya sekitar 54 detik per soal. Latih pembagian waktu di try out supaya tidak kehabisan waktu saat ujian sungguhan.</p>
+        </div>
+        <div class="strat">
+          <div class="time-card">
+            <h3>Contoh pembagian waktu</h3>
+            <p>Saran umum, sesuaikan dengan kekuatanmu masing-masing.</p>
+            <div class="timebar" aria-hidden="true">
+              <div style="width:25%;background:var(--tkp)">TKP</div>
+              <div style="width:25%;background:var(--twk)">TWK</div>
+              <div style="width:40%;background:var(--tiu)">TIU</div>
+              <div style="width:10%;background:var(--soft)">Cek</div>
+            </div>
+            <div class="time-legend">
+              <div class="tl-row"><i style="background:var(--tkp)"></i><span>TKP, 45 soal, kerjakan duluan</span><span>25 menit</span></div>
+              <div class="tl-row"><i style="background:var(--twk)"></i><span>TWK, 30 soal</span><span>25 menit</span></div>
+              <div class="tl-row"><i style="background:var(--tiu)"></i><span>TIU, 35 soal hitungan dan logika</span><span>40 menit</span></div>
+              <div class="tl-row"><i style="background:var(--soft)"></i><span>Cek ulang soal ragu-ragu</span><span>10 menit</span></div>
+            </div>
+            <p class="pace">Total <b>100 menit</b>. TKP biasanya lebih cepat dikerjakan, sehingga sisa waktu bisa dipakai untuk soal TIU yang butuh hitungan.</p>
+          </div>
+          <div class="tips">
+            <div class="tip"><h3>Jangan terpaku pada satu soal</h3><p class="j">Kalau lebih dari satu menit belum ketemu jawabannya, tandai ragu-ragu dan lanjutkan. Kembali lagi di akhir.</p></div>
+            <div class="tip"><h3>Isi semua jawaban</h3><p class="j">Tidak ada nilai minus. Sebelum waktu habis, pastikan tidak ada soal yang kosong.</p></div>
+            <div class="tip"><h3>Di TKP, pilih respons paling ideal</h3><p class="j">Semua pilihan TKP bernilai 1 sampai 5. Pilih sikap yang paling proaktif dan berorientasi pada pelayanan.</p></div>
+            <div class="tip"><h3>Kejar subtes terlemah dulu</h3><p class="j">Lihat skor per subtes di hasil try out. Lolos ketiga ambang batas lebih penting daripada menaikkan satu subtes yang sudah aman.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HASIL ===== -->
+    <section id="hasil" class="result-sec">
+      <div class="wrap">
+        <div class="head c">
+          <span class="pill" style="background:#fff;"><i class="bi bi-bar-chart-line"></i> Hasil Try Out</span>
+          <h2 class="h2">Yang kamu dapat <span>setelah ujian</span></h2>
+        </div>
+        <div class="result-grid">
+          <div class="r-card"><i class="bi bi-lightning-charge"></i><h3>Skor per subtes</h3><p class="j">Nilai TWK, TIU, TKP, dan total langsung keluar begitu kamu klik selesai.</p></div>
+          <div class="r-card"><i class="bi bi-check2-circle"></i><h3>Status passing grade</h3><p class="j">Langsung terlihat subtes mana yang sudah lolos dan mana yang masih kurang.</p></div>
+          <div class="r-card"><i class="bi bi-trophy"></i><h3>Ranking nasional</h3><p class="j">Bandingkan skormu dengan peserta lain dari seluruh Indonesia secara real-time.</p></div>
+          <div class="r-card"><i class="bi bi-graph-up-arrow"></i><h3>Grafik analisis</h3><p class="j">Pantau perkembangan skor dan kelemahan per sub-materi dari try out ke try out.</p></div>
+          <div class="r-card"><i class="bi bi-chat-square-text"></i><h3>Pembahasan soal</h3><p class="j">Kunci jawaban dan pembahasan lengkap tersedia di paket Premium.</p></div>
+          <div class="r-card"><i class="bi bi-patch-check"></i><h3>Sertifikat SKD</h3><p class="j">Unduh sertifikat hasil try out sebagai catatan progres belajarmu.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PAKET ===== -->
+    <section id="paket">
+      <div class="wrap">
+        <div class="head c">
+          <span class="pill"><i class="bi bi-gem"></i> Pilih Try Out</span>
+          <h2 class="h2">Mulai gratis, <span>upgrade kapan saja</span></h2>
+        </div>
+        <div class="cmp">
+          <div class="cmp-head">
+            <div class="info"><h3>Bandingkan paket</h3><p>Sistem CAT dan penilaian sama di kedua paket.</p></div>
+            <div class="ph"><span class="name">Free</span><div class="amt">Rp 0</div><span class="note">Tanpa kartu kredit</span></div>
+            <div class="ph pro"><span class="best">Paling hemat</span><span class="name">Premium</span><div class="amt">Rp 100rb<small>/tahun</small></div><span class="note">Kurang dari Rp 300/hari</span></div>
+          </div>
+          <div class="cmp-row"><div>Try Out SKD 110 soal</div><div><span class="lim">1x Try Out Dasar</span></div><div><b>Tak terbatas</b></div></div>
+          <div class="cmp-row"><div>Ranking nasional</div><div><i class="bi bi-check-circle-fill yes"></i></div><div><i class="bi bi-check-circle-fill yes"></i></div></div>
+          <div class="cmp-row"><div>Sertifikat SKD</div><div><i class="bi bi-check-circle-fill yes"></i></div><div><i class="bi bi-check-circle-fill yes"></i></div></div>
+          <div class="cmp-row"><div>Grafik statistik</div><div><span class="lim">Dasar</span></div><div><b>Lengkap</b></div></div>
+          <div class="cmp-row"><div>Pembahasan &amp; kunci jawaban</div><div><span class="lim">Terbatas</span></div><div><b>Lengkap</b></div></div>
+          <div class="cmp-row"><div>Materi premium</div><div><i class="bi bi-x-circle no"></i></div><div><i class="bi bi-check-circle-fill yes"></i></div></div>
+          <div class="cmp-row"><div>Grup diskusi</div><div><i class="bi bi-x-circle no"></i></div><div><i class="bi bi-check-circle-fill yes"></i></div></div>
+          <div class="cmp-btn">
+            <div></div>
+            <div><a href="https://app.rekrutmencpns.id/register" class="btn btn-white btn-full">Coba Gratis</a></div>
+            <div><a href="https://app.rekrutmencpns.id/register" class="btn btn-sky btn-full">Ambil Premium</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ALUR ===== -->
+    <section id="alur" style="padding-top:0;">
+      <div class="wrap">
+        <div class="head c">
+          <span class="pill"><i class="bi bi-signpost-split"></i> Cara Ikut</span>
+          <h2 class="h2">4 langkah <span>ikut try out</span></h2>
+        </div>
+        <div class="steps">
+          <div class="step"><span class="no-s">01</span><i class="bi bi-person-plus"></i><h3>Daftar akun</h3><p class="j">Registrasi gratis dengan email aktif untuk mendapatkan tiket try out pertamamu.</p></div>
+          <div class="step"><span class="no-s">02</span><i class="bi bi-list-check"></i><h3>Pilih try out</h3><p class="j">Buka menu Try Out di dashboard dan pilih paket SKD yang tersedia.</p></div>
+          <div class="step"><span class="no-s">03</span><i class="bi bi-stopwatch"></i><h3>Kerjakan 100 menit</h3><p class="j">Siapkan koneksi stabil dan tempat tenang, lalu kerjakan 110 soal sampai selesai.</p></div>
+          <div class="step"><span class="no-s">04</span><i class="bi bi-bar-chart"></i><h3>Lihat hasil</h3><p class="j">Cek skor, status passing grade, dan posisimu di ranking nasional.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" style="padding-top:0;">
+      <div class="wrap">
+        <div class="head c">
+          <span class="pill"><i class="bi bi-question-circle"></i> FAQ</span>
+          <h2 class="h2">Seputar <span>Try Out SKD</span></h2>
+        </div>
+        <div class="faq">
+          <details open><summary>Apakah try out ini benar-benar gratis?</summary><p>Ya. Cukup daftar akun untuk mendapatkan 1x Try Out SKD lengkap 110 soal tanpa biaya dan tanpa kartu kredit.</p></details>
+          <details><summary>Apakah formatnya sama dengan SKD CPNS?</summary><p>Ya. Jumlah soal, durasi 100 menit, pembagian TWK, TIU, TKP, dan aturan penilaiannya mengikuti format SKD CPNS, dengan tampilan CAT yang mirip ujian sebenarnya.</p></details>
+          <details><summary>Bagaimana penilaian TKP?</summary><p>Setiap pilihan jawaban TKP punya bobot 1 sampai 5. Tidak ada jawaban yang bernilai 0, jadi skor TKP paling rendah 45 dan paling tinggi 225.</p></details>
+          <details><summary>Apakah bisa dikerjakan lewat HP?</summary><p>Bisa. Try out dapat dikerjakan lewat browser di HP, tablet, maupun laptop. Pastikan koneksi internet stabil selama 100 menit pengerjaan.</p></details>
+          <details><summary>Apa yang terjadi kalau waktu habis?</summary><p>Jawaban yang sudah kamu isi tersimpan dan langsung dinilai. Soal yang belum dijawab bernilai 0.</p></details>
+          <details><summary>Apakah bisa melihat pembahasan soal?</summary><p>Pembahasan lengkap dan kunci jawaban detail tersedia di paket Premium. Paket gratis menampilkan skor, status passing grade, grafik, dan ranking nasional.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>Siap mengukur kemampuanmu?</h2>
+          <p>Ambil try out gratis sekarang dan lihat seberapa siap kamu menghadapi SKD CPNS 2026.</p>
+        </div>
+        <div class="acts">
+          <a href="https://app.rekrutmencpns.id/register" class="btn btn-sky">Mulai Try Out Gratis <i class="bi bi-arrow-right"></i></a>
+          <small>Sudah punya akun? <a href="https://app.rekrutmencpns.id/login">Masuk di sini</a></small>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <a href="https://rekrutmencpns.id" class="logo"><i class="bi bi-mortarboard-fill"></i><span>rekrutmen<b>cpns</b>.id</span></a>
+          <p class="about-f">Teman belajar persiapan CASN dan Sekolah Kedinasan. Bersama kami, mimpi jadi ASN jadi nyata.</p>
+          <div class="soc">
+            <a href="https://www.instagram.com/rekrutmencpns.id/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.threads.net/rekrutmencpns.id/" target="_blank" rel="noopener" aria-label="Threads"><i class="bi bi-threads"></i></a>
+            <a href="https://www.tiktok.com/@rekrutmencpns" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://www.youtube.com/@rekrutmencpns/" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="https://t.me/rekrutmencpnsid" target="_blank" rel="noopener" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Layanan</h4>
+          <a href="https://rekrutmencpns.id/tryout" class="fl">Try Out Gratis</a>
+          <a href="https://rekrutmencpns.id/materi" class="fl">Materi SKD</a>
+          <a href="https://rekrutmencpns.id/cpns" class="fl">Info CPNS 2026</a>
+          <a href="https://rekrutmencpns.id/#paket" class="fl">Paket Premium</a>
+        </div>
+        <div>
+          <h4>Dukungan</h4>
+          <a href="https://rekrutmencpns.id/#faq" class="fl">FAQ</a>
+          <a href="https://rekrutmencpns.id/privasi" class="fl">Kebijakan Privasi</a>
+          <a href="https://wa.me/6289655558055" target="_blank" rel="noopener" class="fl">Kontak Kami</a>
+        </div>
+        <div>
+          <h4>Kontak Admin</h4>
+          <div class="ct"><i class="bi bi-whatsapp"></i><a href="https://wa.me/6289655558055" target="_blank" rel="noopener">+62 896 5555 8055</a></div>
+          <div class="ct"><i class="bi bi-envelope"></i><span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="19787d747077596b7c726b6c6d747c777a69776a37707d">[email&#160;protected]</a></span></div>
+          <div class="ct"><i class="bi bi-geo-alt"></i><span>Indonesia</span></div>
+        </div>
+      </div>
+      <div class="warn"><i class="bi bi-info-circle"></i><span>rekrutmencpns.id adalah platform belajar independen dan bukan situs resmi pemerintah. Pendaftaran CASN resmi hanya melalui <a href="https://sscasn.bkn.go.id" target="_blank" rel="noopener">sscasn.bkn.go.id</a>.</span></div>
+      <div class="copy"><span>&#xA9; 2026 rekrutmencpns.id. All Rights Reserved.</span><span>Didesain untuk pejuang CASN</span></div>
+    </div>
+  </footer>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+    // Navbar
+    (function () {
+      var nav = document.getElementById('nav'), burger = document.getElementById('burger'), menu = document.getElementById('menu');
+      function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 8); }
+      window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+      function setOpen(o) { menu.classList.toggle('open', o); burger.setAttribute('aria-expanded', o); burger.innerHTML = o ? '<i class="bi bi-x-lg"></i>' : '<i class="bi bi-list"></i>'; }
+      burger.addEventListener('click', function () { setOpen(!menu.classList.contains('open')); });
+      menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
+    })();
+
+    // Hitung hari menuju 20 November 2026 00.00 WIB
+    (function () {
+      var target = Date.parse('2026-11-20T00:00:00+07:00'), el = document.getElementById('heroDays');
+      var days = Math.ceil((target - Date.now()) / 86400000);
+      if (days > 0) el.textContent = days + ' hari';
+      else document.getElementById('heroAnn').innerHTML = '<span>Info</span> Seleksi CPNS 2026 sudah dimulai, latihan sekarang';
+    })();
+
+    // Timer hiasan di kartu peserta
+    (function () {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var left = 100 * 60, el = document.getElementById('timer');
+      setInterval(function () {
+        left = left > 0 ? left - 1 : 100 * 60;
+        var h = Math.floor(left / 3600), m = Math.floor(left % 3600 / 60), s = left % 60;
+        el.textContent = '0' + h + ':' + (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+      }, 1000);
+    })();
+
+    // Kalkulator passing grade (acuan KepmenPANRB 321/2024)
+    (function () {
+      var PG = { twk: 65, tiu: 80, tkp: 166 }, MAX = { twk: 150, tiu: 175, tkp: 225 }, MIN = { twk: 0, tiu: 0, tkp: 45 };
+      var COL = { twk: 'var(--twk)', tiu: 'var(--tiu)', tkp: 'var(--tkp)' }, NAMA = { twk: 'TWK', tiu: 'TIU', tkp: 'TKP' };
+      function cap(k) { return k.charAt(0).toUpperCase() + k.slice(1); }
+      function val(k) { return Math.min(MAX[k], Math.max(MIN[k], parseInt(document.getElementById(k + 'N').value, 10) || 0)); }
+      function update() {
+        var total = 0, fail = [];
+        ['twk', 'tiu', 'tkp'].forEach(function (k) {
+          var v = val(k), ok = v >= PG[k]; total += v;
+          var bar = document.getElementById('bar' + cap(k)), st = document.getElementById('st' + cap(k));
+          bar.style.width = (v / MAX[k] * 100) + '%';
+          bar.style.background = ok ? COL[k] : 'var(--red)';
+          st.className = 'st ' + (ok ? 'ok' : 'no');
+          st.textContent = ok ? 'LOLOS' : 'KURANG ' + (PG[k] - v);
+          if (!ok) fail.push(NAMA[k]);
+        });
+        document.getElementById('resTotal').textContent = total;
+        var vd = document.getElementById('verdict'), adv = document.getElementById('advice');
+        if (!fail.length) {
+          vd.className = 'verdict ok'; vd.innerHTML = '<i class="bi bi-check-circle-fill"></i> Lolos passing grade';
+          adv.textContent = 'Ketiga subtes sudah di atas ambang batas. Terus naikkan total skormu agar bisa bersaing di peringkat formasi pilihan.';
+        } else {
+          vd.className = 'verdict no'; vd.innerHTML = '<i class="bi bi-x-circle-fill"></i> Belum lolos';
+          adv.textContent = 'Fokus latihan di ' + fail.join(' dan ') + '. Satu subtes di bawah ambang batas sudah membuat hasil SKD tidak lolos.';
+        }
+      }
+      ['twk', 'tiu', 'tkp'].forEach(function (k) {
+        var r = document.getElementById(k + 'R'), n = document.getElementById(k + 'N');
+        r.addEventListener('input', function () { n.value = r.value; update(); });
+        n.addEventListener('input', function () { r.value = val(k); update(); });
+        n.addEventListener('blur', function () { n.value = val(k); update(); });
+      });
+      update();
+    })();
+  </script>
+</body>
+</html>
